@@ -27,6 +27,20 @@
         <div class="card m-4">
             <div class="card-body">Welcome to Home Page</div>
         </div>
+
+        <script>
+
+        function doSomething(){
+
+        alert("Hello from JavaScript");
+
+        }
+
+        </script>
+
+        <button class="btn btn-primary" onclick="doSomething()">
+        Press Me
+        </button>
         @endsection
     </body>
 
