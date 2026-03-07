@@ -1,4 +1,8 @@
 {
+    "autoload": {
+    "files": ["app/helpers.php"]
+    },
+    
     "$schema": "https://getcomposer.org/schema.json",
     "name": "laravel/laravel",
     "type": "project",
@@ -83,4 +87,5 @@
     },
     "minimum-stability": "stable",
     "prefer-stable": true
+
 }
